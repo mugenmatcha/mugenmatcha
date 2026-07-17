@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: mugenamatcha.github.io/mugenmatcha
+  baseUrl: mugenamatcha.github.io
   ignorePatterns:
     - private
     - templates
