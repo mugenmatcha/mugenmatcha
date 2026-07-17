@@ -36,3 +36,25 @@ Wielder of the primordial power of infinitea
 ---
 ## Test 0.01
 Hello world. Why are you not hiding properties?
+
+This has been resolved. The option to hide the properties could only be set at the quartz.config.yaml file. Silly me. 
+
+```yaml
+  - source: github:quartz-community/note-properties
+    enabled: true
+    options:
+      includeAll: false
+      includedProperties:
+        - description
+        - tags
+        - aliases
+      excludedProperties: []
+      hidePropertiesView: true
+      delimiters: ---
+      language: yaml
+```
+
+Here, the `hidePropertiesView` has been set to `true`
+
+
+## Test 0.02

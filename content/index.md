@@ -1,6 +1,8 @@
 ---
-title: Welcome to Quartz
+title: Hello, browser of the web 
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+I am leaving this blank until I am able to populate it with useful information or knowledge.
+
+mugenmatcha,
+solvitur ambulando
