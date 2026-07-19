@@ -4,7 +4,10 @@ on:
   push:
     branches:
       - v5
- 
+
+env:
+  THEME_NAME: yin-and-yang
+
 permissions:
   contents: read
   pages: write
