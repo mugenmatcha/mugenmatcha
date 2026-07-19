@@ -22,10 +22,15 @@ I shall try to entertain your curious brain.
 
 ---
 
-Hello me, in the future, you are probably looking for `npx quartz build --serve`
+Hello me, in the future, you are probably looking for 
+```
+npx quartz build --serve
+```
 
-You may now visit `http://localhost:8080`
-
+You may now visit 
+```
+http://localhost:8080
+```
 ---
 
 Lovelots,

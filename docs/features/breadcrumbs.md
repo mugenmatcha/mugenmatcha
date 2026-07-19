@@ -45,7 +45,7 @@ ExternalPlugin.Breadcrumbs({
 
 When passing in your own options, you can omit any or all of these fields if you'd like to keep the default value for that field.
 
-You can also adjust where the breadcrumbs will be displayed by changing the `layout.position` field in the plugin entry in `quartz.config.yaml` (see [[layout]]).
+You can also adjust where the breadcrumbs will be displayed by changing the `layout.position` field in the plugin entry in `quartz.config.yaml` (see [[000-00-Gray/Documentation/Layout]]).
 
 Want to customize it even more?
 

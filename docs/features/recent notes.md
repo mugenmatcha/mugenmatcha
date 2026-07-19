@@ -3,7 +3,7 @@ title: Recent Notes
 tags: component
 ---
 
-Quartz can generate a list of recent notes based on some filtering and sorting criteria. Though this component isn't included in any [[layout]] by default, you can add it by installing the plugin and configuring it in `quartz.config.yaml`.
+Quartz can generate a list of recent notes based on some filtering and sorting criteria. Though this component isn't included in any [[000-00-Gray/Documentation/Layout]] by default, you can add it by installing the plugin and configuring it in `quartz.config.yaml`.
 
 > [!note]
 > For information on how to add, remove or configure plugins, see the [[configuration#Plugins|Configuration]] page.
